@@ -3,7 +3,8 @@ This project follows a 5-layer Clean Architecture approach to ensure a clean, ma
 
 <img width="888" height="433" alt="image" src="https://github.com/user-attachments/assets/7d4045fe-9a62-4de0-ba82-8096861f7243" />
 This diagram illustrates a 5-Layer Clean Architecture design for an ASP.NET Core Web API. Each layer has a specific responsibility, and the flow of data is strictly managed to ensure separation of concerns.
-
+<br>
+<br>
 <table>
   <thead>
     <tr>
